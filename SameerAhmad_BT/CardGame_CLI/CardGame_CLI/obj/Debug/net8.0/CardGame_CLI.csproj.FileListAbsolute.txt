@@ -1,0 +1,14 @@
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\bin\Debug\net8.0\CardGame_CLI.exe
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\bin\Debug\net8.0\CardGame_CLI.deps.json
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\bin\Debug\net8.0\CardGame_CLI.runtimeconfig.json
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\bin\Debug\net8.0\CardGame_CLI.dll
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\bin\Debug\net8.0\CardGame_CLI.pdb
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\obj\Debug\net8.0\CardGame_CLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\obj\Debug\net8.0\CardGame_CLI.AssemblyInfoInputs.cache
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\obj\Debug\net8.0\CardGame_CLI.AssemblyInfo.cs
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\obj\Debug\net8.0\CardGame_CLI.csproj.CoreCompileInputs.cache
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\obj\Debug\net8.0\CardGame_CLI.dll
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\obj\Debug\net8.0\refint\CardGame_CLI.dll
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\obj\Debug\net8.0\CardGame_CLI.pdb
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\obj\Debug\net8.0\CardGame_CLI.genruntimeconfig.cache
+C:\_Projects\SameerAhmad_BT\CardGame_CLI\CardGame_CLI\obj\Debug\net8.0\ref\CardGame_CLI.dll
